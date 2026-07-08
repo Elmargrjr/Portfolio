@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/public/css/style.css">
+<link rel="stylesheet" href="public/css/style.css">
 <script>
   (function(){
     var t = 'light';
@@ -62,30 +62,25 @@
 
       <div class="hero-visual" aria-hidden="true">
         <svg class="schematic" viewBox="0 0 420 360" xmlns="http://www.w3.org/2000/svg">
-
           <g class="trace-soft" opacity=".55">
             <path d="M20 40 H400 M20 320 H400 M40 20 V340 M380 20 V340"/>
           </g>
-
           <path class="trace draw"    d="M262 130 H310 L340 100 H392"/>
           <path class="trace draw d2" d="M262 165 H330 L356 191 V240"/>
           <path class="trace draw d3" d="M262 200 H300 L326 226 H392"/>
           <path class="trace draw d4" d="M158 236 V276 L132 302 H60"/>
           <path class="trace draw d2" d="M210 236 V300 H288"/>
           <path class="trace draw d3" d="M158 130 V96 L128 66 H56"/>
-          
           <circle class="pad" cx="392" cy="100" r="5"/>
           <circle class="pad" cx="356" cy="240" r="5"/>
           <circle class="pad" cx="392" cy="226" r="5"/>
           <circle class="pad" cx="60"  cy="302" r="5"/>
           <circle class="pad" cx="288" cy="300" r="5"/>
           <circle class="pad" cx="56"  cy="66"  r="5"/>
-
           <text class="sig-label" x="336" y="90">SW_OUT</text>
           <text class="sig-label" x="300" y="245">DATA_BUS</text>
-          <text class="sig-label" x="64" y="292" >HW_CTRL</text>
+          <text class="sig-label" x="64" y="292">HW_CTRL</text>
           <text class="sig-label" x="64" y="56">SENS_IN</text>
-
           <rect class="chip-body" x="158" y="128" width="104" height="110" rx="8"/>
           <circle cx="172" cy="142" r="3.5" fill="none" stroke="var(--muted)" stroke-width="1.2"/>
           <text class="chip-label" x="176" y="188">EGJ-01</text>
@@ -157,7 +152,7 @@
 
       <article class="card wide reveal">
         <div class="card-media">
-          <video src="/public/videos/zerion-demo.mp4" poster="/public/images/zerion-poster.jpg"
+          <video src="public/videos/zerion-demo.mp4" poster="public/images/zerion-poster.jpg"
                  autoplay muted loop playsinline preload="metadata"
                  aria-label="Demonstração da rede social Zerion: feed, notificações e mensagens em funcionamento"></video>
           <span class="live">Demo em funcionamento</span>
@@ -170,7 +165,7 @@
 
       <article class="card reveal">
         <div class="card-media">
-          <video src="/public/videos/mao-robotica.mp4" poster="/public/images/mao-robotica-poster.jpg"
+          <video src="public/videos/mao-robotica.mp4" poster="public/images/mao-robotica-poster.jpg"
                  autoplay muted loop playsinline preload="metadata"
                  aria-label="Demonstração: luva com sensores controlando a mão robótica em tempo real"></video>
           <span class="live">Protótipo em funcionamento</span>
@@ -183,7 +178,7 @@
 
       <article class="card reveal">
         <div class="card-media">
-          <video src="/public/videos/gestao-energetica.mp4" poster="/public/images/gestao-energetica-poster.jpg"
+          <video src="public/videos/gestao-energetica.mp4" poster="public/images/gestao-energetica-poster.jpg"
                  autoplay muted loop playsinline preload="metadata"
                  aria-label="Demonstração: protótipo de automação do ar-condicionado em funcionamento"></video>
           <span class="live">Protótipo em funcionamento</span>
@@ -240,9 +235,9 @@
       <p class="reveal">Estou aberto a oportunidades de estágio, emprego, projetos e colaborações que envolvam software, hardware ou — de preferência — os dois ao mesmo tempo.</p>
       <div class="contact-list reveal">
         <a href="https://github.com/Elmargrjr" target="_blank" rel="noopener">
-          <span class="k">GitHub</span><span class="v">https://github.com/Elmargrjr ↗</span>
+          <span class="k">GitHub</span><span class="v">github.com/Elmargrjr ↗</span>
         </a>
-        <a href="junigrossl@gmail.com">
+        <a href="mailto:junigrossl@gmail.com">
           <span class="k">E-mail</span><span class="v">junigrossl@gmail.com ↗</span>
         </a>
       </div>
@@ -274,7 +269,9 @@
   syncThemeUI();
 
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.querySelectorAll('.card-media video').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+    document.querySelectorAll('.card-media video').forEach(v => {
+      v.removeAttribute('autoplay'); v.pause(); v.controls = true;
+    });
   }
 
   const io = new IntersectionObserver((entries)=>{
